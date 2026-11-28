@@ -1,8 +1,4 @@
-from testhellos import (
-    reverse_string,
-    count_words,
-    capitalize_words
-)
+from testhellos import capitalize_words, count_words, reverse_string
 
 
 def test_reverse_string():
